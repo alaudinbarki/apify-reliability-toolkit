@@ -44,3 +44,11 @@
 ## 9. Links
 
 - Related docs: `02-technical-requirement.md`, `03-app-flow.md`, `04-design-brief.md`, `05-backend-schema.md`, `06-implementation-plan.md`
+
+## Business model direction — Service-as-a-Software (owner rule, 2026-12-04)
+
+Owner direction, not a description of the current code: this product is to be sold as micro
+**Service-as-a-Software**, not classic SaaS. The buyer gets a finished result (a report, a fix, a
+delivered file or message) priced per job, instead of a tool or dashboard they must learn and run
+themselves on a monthly seat. Any new scope should be written as "we do X for you, you get Y".
+Full rule: `~/.claude/owner-rules.md` §5.
